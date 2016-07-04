@@ -3,7 +3,7 @@ Welcome to the lp74_atoms wiki!
 HCI project
 
 ## Synopsis
-App generate randomly atoms and try to create molecules.
+App generate random atoms and try to create molecules.
 User can drag and drop items (atoms) in the pool.
 User can start, stop simulation and set simulation speed.
 Easter egg in help 
